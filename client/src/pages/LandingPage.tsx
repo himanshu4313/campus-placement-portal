@@ -22,7 +22,7 @@ const LandingPage: React.FC = () => {
     totalOffers: 84,
     highestPackage: 3500000,
     averagePackage: 1240000,
-    placementRate: 86.4
+    placementRate: 75.4
   });
 
   useEffect(() => {
